@@ -55,4 +55,4 @@ Artist-With-Multiple-Profiles,<spotify id 1>,<spotify id 2>,...,<spotify id n>, 
 ```
 If an artist has multiple profiles, we use the last integer argument as a percentage that is applied on all alternative profiles when adding monthly listeners and followers to the main account. For example, we may want only roughly 30% of listeners from alternative profiles to be added to the monthly listener count, so we input `30` in the last field.
 
-An example file can be found [here](https://madladsquad.com/modus-mio-artists.csv)
+An example file can be found [here](https://madladsquad.com/modus-mio-artists.csv).
