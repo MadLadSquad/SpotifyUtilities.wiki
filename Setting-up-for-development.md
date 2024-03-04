@@ -57,4 +57,4 @@ If an artist has multiple profiles, we use the last integer argument as a percen
 
 An example file used in production can be found [here](https://madladsquad.com/modus-mio-artists.csv).
 
-For a normal example file, use the `artist-list-example.csv` provided with the repository. Simply rename it to `artist-list.csv` when you want to use it.
+For a normal example file, use the `artists-list-example.csv` provided with the repository. Simply rename it to `artists-list.csv` when you want to use it.
