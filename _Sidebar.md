@@ -4,5 +4,5 @@
 - Official Spotify API
   - Generating a release birthday calendar
 - Unofficial Spotify API
-  - Generating unofficial artist data
+  - [Generating unofficial artist data](https://github.com/MadLadSquad/SpotifyUtilities/wiki/Generating-unofficial-artist-data)
   - Getting a list of top artists by monthly listeners
