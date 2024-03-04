@@ -1,6 +1,6 @@
 
 - [Home](https://github.com/MadLadSquad/SpotifyUtilities/wiki/Home)
-- Setting up for development
+- [Setting up for development](https://github.com/MadLadSquad/SpotifyUtilities/wiki/Setting-up-for-development)
 - Official Spotify API
   - Generating a release birthday calendar
 - Unofficial Spotify API
