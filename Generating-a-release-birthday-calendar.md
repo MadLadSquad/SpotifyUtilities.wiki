@@ -5,7 +5,7 @@ First, make sure that you have the correct configuration as listed [here](https:
 
 Next, run the `generate-release-date-data.py <path to artist-data.csv file>` script.
 
-## Authentication
+## Authentication and generating the calendar
 To authenticate with the API, do the following:
 
 1. Open the hosted URL, in this case: `http://localhost:5000`
