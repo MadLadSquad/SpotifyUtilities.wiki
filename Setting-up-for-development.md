@@ -31,3 +31,18 @@ Some scripts make use of an unofficial Spotify API, using the [sp-playcount-libr
 The `spotify_username` is your username that can be found [here](https://www.spotify.com/bg-en/account/profile/), while `spotify_password` is the account password for your profile that you use to log in normally. Once you run the command once, you can rerun it without specifying a username or password.
 
 Run the server once and check if it launches successfully.
+
+## Configuring for official API usage
+Once you've installed everything required for using the official API, open a Spotify Developer account and create an application. Once you have created an application, do the following:
+
+1. On the Spotify developer dashboard, edit your application and add a redirect URI like this: `http://localhost:5000/callback`
+1. Create a top-level file in the `SpotifyUtils` folder called `config.json`
+1. Add the following data inside it:
+   ```json
+   {
+       "client_id": "<your application's client ID>",
+       "client_secret": "<your application's client secret>",
+       "redirect_uri": "http://localhost:5000/callback",
+       "scope": ""
+   }
+   ```
