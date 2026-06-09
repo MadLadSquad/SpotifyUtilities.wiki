@@ -12,8 +12,8 @@ To authenticate with the API, do the following:
 1. Log in with your Spotify account
 1. You should be redirected to a loading page.
 
-The page should be loading for around 15-20 minutes if your `artists` file is big, as we're adding sleeps to minimise the chance of getting rate limited by the Spotify API.
+The page should be loading for around 15-20 minutes if your `artists` file is big, as we're adding sleeps to minimise the chance of getting rate-limited by the Spotify API.
 
-Once the operation has finished, save the returned JSON data from your browser as `artists.json` in the top level repository directory.
+Once the operation has finished, save the returned JSON data from your browser as `artists.json` in the top-level repository directory.
 
 Finally, run the `generate-calendar-from-data.py` script. This script will generate a `releases.ics` file that you can then use to import events into any calendar application.

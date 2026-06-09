@@ -17,8 +17,8 @@ To set up the project do the following:
    1. Flask: `pip install flask`
    1. Spotipy: `pip install spotipy`
    1. iCalendar: `pip install icalendar`
-   1. datetime(if not already installed): `pip install datetime`
-   1. pathlib(if not already installed): `pip install pathlib`
+   1. datetime (if not already installed): `pip install datetime`
+   1. pathlib (if not already installed): `pip install pathlib`
 
 ### For using the unofficial API
 Some scripts make use of an unofficial Spotify API, using the [sp-playcount-librespot](https://github.com/MadLadSquad/sp-playcount-librespot) server. To use it do the following:
@@ -50,10 +50,10 @@ Once you've installed everything required for using the official API, open a Spo
 ## Create a list of artists
 Most utilities in this repository require a file containing a list of artists and their IDs to work correctly. The file should have the following syntax:
 ```
-Arstist,<spotify id here>
+Artist,<spotify id here>
 Artist-With-Multiple-Profiles,<spotify id 1>,<spotify id 2>,...,<spotify id n>, <a number from 0-100>
 ```
-If an artist has multiple profiles, we use the last integer argument as a percentage that is applied on all alternative profiles when adding monthly listeners and followers to the main account. For example, we may want only roughly 30% of listeners from alternative profiles to be added to the monthly listener count, so we input `30` in the last field.
+If an artist has multiple profiles, we use the last integer argument as a percentage that is applied to all alternative profiles when adding monthly listeners and followers to the main account. For example, we may want only roughly 30% of listeners from alternative profiles to be added to the monthly listener count, so we input `30` in the last field.
 
 An example file used in production can be found [here](https://madladsquad.com/modus-mio-artists.csv).
 
